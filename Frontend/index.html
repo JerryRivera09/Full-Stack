@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Iniciar Sesión</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Formulario de Login (visible por defecto) -->
+  <div class="container" id="loginContainer">
+    <h2>Iniciar Sesión</h2>
+    <form id="loginForm">
+  <input type="email" id="loginEmail" placeholder="Correo electrónico" required />
+  <input type="password" id="loginPassword" placeholder="Contraseña" required />
+  <div id="loginMessage" class="message"></div>
+  <button type="submit">Continuar</button>
+</form>
+    <p class="toggle">
+      ¿No tienes cuenta? <a href="#" id="showRegister">Regístrate</a>
+    </p>
+  </div>
+
+  <!-- Formulario de Registro (oculto al inicio) -->
+  <div class="container hidden" id="registerContainer">
+    <h2>Crear Cuenta</h2>
+    <form id="registerForm">
+  <input type="email" id="registerEmail" placeholder="Correo electrónico" required />
+  <input type="password" id="registerPassword" placeholder="Contraseña" required />
+  <input type="password" id="confirmPassword" placeholder="Confirmar contraseña" required />
+  <div id="registerMessage" class="message"></div>
+  <button type="submit" id="registerBtn">Crear Cuenta</button>
+</form>
+    <p class="toggle">
+      ¿Ya tienes cuenta? <a href="#" id="showLogin">Inicia sesión</a>
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
